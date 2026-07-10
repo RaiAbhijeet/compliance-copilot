@@ -1,0 +1,37 @@
+Datenschutzerklärung — Beispiel Musterfirma GmbH
+
+1. Verantwortlicher
+Verantwortlich für die Datenverarbeitung ist die Musterfirma GmbH, Musterstraße 1, 86150 Augsburg. Sie erreichen uns per E-Mail unter datenschutz@musterfirma.de.
+
+2. Datenschutzbeauftragter
+Unser Datenschutzbeauftragter ist Herr Max Mustermann, erreichbar unter dpo@musterfirma.de.
+
+3. Kategorien verarbeiteter Daten
+Wir verarbeiten folgende Kategorien personenbezogener Daten: Name, E-Mail-Adresse, IP-Adresse, Nutzungsdaten der Website sowie Zahlungsinformationen.
+
+4. Zwecke der Verarbeitung
+Ihre Daten werden zur Bereitstellung unserer Dienstleistungen, zur Vertragsabwicklung, zur Beantwortung von Anfragen sowie zur Verbesserung unseres Angebots verarbeitet.
+
+5. Rechtsgrundlage
+Die Verarbeitung erfolgt auf Grundlage von Art. 6 Abs. 1 lit. b DSGVO (Vertragserfüllung) sowie Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse). Soweit eine Einwilligung erforderlich ist, erfolgt die Verarbeitung auf Grundlage von Art. 6 Abs. 1 lit. a DSGVO.
+
+6. Speicherdauer
+Wir speichern Ihre personenbezogenen Daten nur so lange, wie es für die genannten Zwecke erforderlich ist. Vertragsdaten werden für die Dauer der gesetzlichen Aufbewahrungsfristen von bis zu 10 Jahren gespeichert und anschließend gelöscht.
+
+7. Empfänger / Dritte
+Ihre Daten werden an folgende Auftragsverarbeiter weitergegeben: unseren Hosting-Anbieter und unseren Zahlungsdienstleister. Mit diesen bestehen Auftragsverarbeitungsverträge nach Art. 28 DSGVO.
+
+8. Übermittlung in Drittländer
+Eine Übermittlung Ihrer Daten in Länder außerhalb der EU/des EWR findet nicht statt.
+
+9. Cookies
+Unsere Website verwendet technisch notwendige Cookies sowie mit Ihrer Einwilligung Analyse-Cookies. Sie können Ihre Einwilligung jederzeit über unsere Cookie-Einstellungen widerrufen.
+
+10. Ihre Rechte
+Sie haben das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit sowie das Recht auf Widerspruch gegen die Verarbeitung.
+
+11. Beschwerderecht
+Sie haben das Recht, sich bei einer Datenschutz-Aufsichtsbehörde über die Verarbeitung Ihrer personenbezogenen Daten zu beschweren.
+
+12. Automatisierte Entscheidungsfindung
+Eine automatisierte Entscheidungsfindung einschließlich Profiling findet nicht statt.
